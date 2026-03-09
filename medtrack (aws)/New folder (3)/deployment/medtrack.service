@@ -1,0 +1,13 @@
+[Unit]
+Description=MedTrack Flask Application
+After=network.target
+
+[Service]
+User=ec2-user
+WorkingDirectory=/home/ec2-user/medtrack
+Environment="PATH=/home/ec2-user/medtrack/venv/bin"
+ExecStart=/home/ec2-user/medtrack/venv/bin/gunicorn --workers 3 --bind 0.0.0.0:8000 app:app
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

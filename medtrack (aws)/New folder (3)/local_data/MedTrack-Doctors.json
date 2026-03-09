@@ -1,0 +1,18 @@
+[
+  {
+    "DoctorID": "92954b38-e2bd-4a67-8809-8c6b99771a70",
+    "Email": "doctor@medtrack.com",
+    "Password": "scrypt:32768:8:1$EJ0HvJgjl0z4vmYr$335526a1227fbb1c93dfe097d5fd22120ecd3ee290289cfc012413c52b5c50c0c3ff2a5e76bcc8a7f0c010b75526d1de6effea4890020344372338b9ce615331",
+    "Name": "Dr. John Smith",
+    "Specialization": "General Medicine",
+    "LicenseNumber": "MD12345"
+  },
+  {
+    "DoctorID": "6495daa6-a024-42f7-93de-d3d01ff0fc3c",
+    "Email": "doctor@medtrack.com",
+    "Password": "scrypt:32768:8:1$HEMnxpQeSymRXiNq$5272776d1cee0ca5074e67f7748bd3db39f6a6f9c58aeea7199d1f1605ea12b0c7e16374da22beeb2007ebb9806d9253144ccdf3284ba422f154fe3768a47fed",
+    "Name": "Dr. John Smith",
+    "Specialization": "General Medicine",
+    "LicenseNumber": "MD12345"
+  }
+]

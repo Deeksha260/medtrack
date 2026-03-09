@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}Submit Diagnosis - MedTrack{% endblock %}
+
+{% block content %}
+<h2>Submit Diagnosis</h2>
+
+<div class="card">
+    <p><strong>Appointment Date:</strong> {{ appointment.Date }} at {{ appointment.Time }}</p>
+    <p><strong>Reason:</strong> {{ appointment.Reason }}</p>
+</div>
+
+<form method="POST" class="form-container">
+    <textarea name="diagnosis" placeholder="Diagnosis" required></textarea>
+    <textarea name="prescription" placeholder="Prescription" required></textarea>
+    
+    <button type="submit" class="btn">Submit Diagnosis</button>
+    <a href="{{ url_for('doctor.dashboard') }}" class="btn-secondary">Cancel</a>
+</form>
+{% endblock %}

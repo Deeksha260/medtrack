@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}Doctor Login - MedTrack{% endblock %}
+
+{% block content %}
+<div class="form-container">
+    <h2>Doctor Portal</h2>
+    <p>Access your medical practice dashboard</p>
+    
+    <form method="POST">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="doctor@medtrack.com" required>
+        
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        
+        <button type="submit" class="btn btn-large">Sign In</button>
+    </form>
+</div>
+{% endblock %}

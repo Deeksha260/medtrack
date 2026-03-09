@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero">
+    <h2>Healthcare Made Simple</h2>
+    <p>Your complete health management platform in one place</p>
+    
+    <div class="login-options">
+        <div class="card">
+            <div class="card-icon">👤</div>
+            <h3>For Patients</h3>
+            <p>Book appointments instantly, access medical records, and take control of your health journey</p>
+            <a href="{{ url_for('auth.register_patient') }}" class="btn btn-success btn-large">Start Free Today</a>
+            <a href="{{ url_for('auth.login_patient') }}" class="btn-secondary">Already a Member?</a>
+        </div>
+        
+        <div class="card">
+            <div class="card-icon">⚕️</div>
+            <h3>For Healthcare Providers</h3>
+            <p>Streamline your practice, manage appointments, and deliver exceptional patient care</p>
+            <a href="{{ url_for('auth.login_doctor') }}" class="btn btn-large">Access Portal</a>
+        </div>
+    </div>
+</div>
+
+<div class="features">
+    <div class="feature-card">
+        <div class="feature-icon">📅</div>
+        <h4>Smart Scheduling</h4>
+        <p>Book appointments in seconds with real-time availability</p>
+    </div>
+    <div class="feature-card">
+        <div class="feature-icon">📋</div>
+        <h4>Digital Records</h4>
+        <p>Access your complete medical history anytime, anywhere</p>
+    </div>
+    <div class="feature-card">
+        <div class="feature-icon">💊</div>
+        <h4>E-Prescriptions</h4>
+        <p>Get digital prescriptions sent directly to your pharmacy</p>
+    </div>
+    <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h4>Bank-Level Security</h4>
+        <p>Your health data is encrypted and completely private</p>
+    </div>
+</div>
+{% endblock %}

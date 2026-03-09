@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Doctor Dashboard - MedTrack{% endblock %}
+
+{% block content %}
+<div class="dashboard">
+    <h2>Welcome, Dr. {{ session.user_name }}</h2>
+
+    <h3>Your Appointments</h3>
+    <div class="appointments-list">
+        {% if appointments %}
+            {% for appt in appointments %}
+            <div class="card">
+                <p><strong>Date:</strong> {{ appt.Date }} at {{ appt.Time }}</p>
+                <p><strong>Reason:</strong> {{ appt.Reason }}</p>
+                <span class="status-badge status-{{ appt.Status.lower() }}">{{ appt.Status }}</span>
+                <div style="margin-top: 20px;">
+                    <a href="{{ url_for('doctor.submit_diagnosis', appointment_id=appt.AppointmentID) }}" class="btn">Submit Diagnosis</a>
+                </div>
+            </div>
+            {% endfor %}
+        {% else %}
+            <div class="card">
+                <p style="text-align: center; color: #64748b;">No appointments scheduled.</p>
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

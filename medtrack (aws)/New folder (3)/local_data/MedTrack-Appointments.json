@@ -1,0 +1,12 @@
+[
+  {
+    "AppointmentID": "05d33124-90c0-4e9a-8611-7c8aacc9c8e6",
+    "PatientID": "369ab7ab-6eaf-42b2-a6d4-028e4c060007",
+    "DoctorID": "92954b38-e2bd-4a67-8809-8c6b99771a70",
+    "Date": "2026-03-06",
+    "Time": "10:53",
+    "Reason": "i need dr\r\n",
+    "Status": "Scheduled",
+    "CreatedAt": "2026-03-05T09:53:16.929656"
+  }
+]

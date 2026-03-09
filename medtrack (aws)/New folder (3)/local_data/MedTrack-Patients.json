@@ -1,0 +1,11 @@
+[
+  {
+    "PatientID": "369ab7ab-6eaf-42b2-a6d4-028e4c060007",
+    "Email": "doctor@medtrack.com",
+    "Password": "scrypt:32768:8:1$x6zytVW7DKHQdWZx$d38aff74f5174e2fb64e11156c38b1a6a0c6caf33209043c87edc268a4adffa683aedffef13dddb1423a2ceb2d329efad19f144fd070f3a2fefc84e889534815",
+    "Name": "kumar",
+    "Phone": "87654323456",
+    "DateOfBirth": "2026-03-06",
+    "MedicalHistory": []
+  }
+]
